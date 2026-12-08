@@ -99,13 +99,15 @@ export const mapzen = pelias;
 
 /**
  * Implementation of the [Openrouteservice](https://openrouteservice.org/dev/#/api-docs/geocode) geocoder
+ *
+ * Uses the HeiGIT API (`api.heigit.org`), which replaced `api.openrouteservice.org` in 2026.
  */
 export class Openrouteservice extends Pelias {
   constructor(options?: Partial<PeliasOptions>) {
     super(
       Object.assign(
         {
-          serviceUrl: 'https://api.openrouteservice.org/geocode'
+          serviceUrl: 'https://api.heigit.org/pelias/v1'
         },
         options
       )

@@ -8,7 +8,7 @@ describe('L.Control.Geocoder.Openrouteservice', () => {
 
   it('geocodes Innsbruck', async () => {
     const result = await mockFetchRequest(
-      'https://api.openrouteservice.org/geocode/search?api_key=0123&text=innsbruck',
+      'https://api.heigit.org/pelias/v1/search?api_key=0123&text=innsbruck',
       {
         geocoding: {
           version: '0.2',
